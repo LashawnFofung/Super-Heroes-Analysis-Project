@@ -1,7 +1,6 @@
-<div align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/readme-header-dark.svg"><img src="assets/readme/readme-header-light.svg" width="880" alt="Superheroes Analysis: exploratory SQL on 732 comic book heroes."></picture></p>
 
-# 🦸 Superheroes Analysis
-### Exploratory SQL analysis of 732 comic book heroes
+<div align="center">
 
 **SQL · MySQL · Tableau** · Completed July 2025
 
@@ -11,6 +10,25 @@
 [![Superheroes Analysis Dashboard](Images/Superheroes%20Analysis%20Dashboard.png)](https://public.tableau.com/views/SuperheroesAnalysisProject/Dashboard1?%3Alanguage=en-US&publish=yes&%3Asid=&%3Aredirect=auth&%3Adisplay_count=n&%3Aorigin=viz_share_link)
 
 </div>
+
+## Quick Tour
+
+The dark blue card is the data lesson behind every average.
+
+<table>
+<tr>
+<td><a href="#-two-publishers-dominate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-01-two-publishers-dominate-dark.svg"><img src="assets/readme/card-01-two-publishers-dominate-light.svg" width="420" alt="Two Publishers Dominate: 82% of all heroes. Finding."></picture></a></td>
+<td><a href="#-heroes-skew-male"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-02-heroes-skew-male-dark.svg"><img src="assets/readme/card-02-heroes-skew-male-light.svg" width="420" alt="Heroes Skew Male: 69% male. Finding."></picture></a></td>
+</tr>
+<tr>
+<td><a href="#-good-outnumbers-bad"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-03-good-outnumbers-bad-dark.svg"><img src="assets/readme/card-03-good-outnumbers-bad-light.svg" width="420" alt="Good Outnumbers Bad: About 2.4 to 1. Finding."></picture></a></td>
+<td><a href="#-physical-traits-heroes-with-recorded-values-only"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-04-physical-traits-dark.svg"><img src="assets/readme/card-04-physical-traits-light.svg" width="420" alt="Physical Traits: Recorded values only. Finding."></picture></a></td>
+</tr>
+<tr>
+<td><a href="#data-quality"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-05-data-quality-dark.svg"><img src="assets/readme/card-05-data-quality-light.svg" width="420" alt="Data Quality: −99 means missing. Lesson."></picture></a></td>
+<td><a href="#sql-techniques"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-06-sql-techniques-dark.svg"><img src="assets/readme/card-06-sql-techniques-light.svg" width="420" alt="SQL Techniques: GROUP BY, HAVING, CASE. SQL."></picture></a></td>
+</tr>
+</table>
 
 ---
 
@@ -115,8 +133,8 @@ The most useful lesson from this dataset was handling messy data before trusting
 
 | Level | Questions answered | SQL | Results |
 |---|---|---|---|
-| **Basic** | Heroes per publisher · by gender · by alignment · average height and weight | [Basic Queries.sql](SQL%20Queries/Basic%20Queries.sql) | [Basic results](Results/Basic%20Queries.md) |
-| **Advanced** | Averages by gender and alignment · race mix by publisher · publishers with mixed alignments · weight by race · eye-color groups · window-function comparisons | [Advanced Queries.sql](SQL%20Queries/Advanced%20Queries.sql) | [Advanced results](Results/Advanced%20Queries.md) |
+| **Basic** | Heroes per publisher · by gender · by alignment · average height and weight | [basic_queries.sql](SQL%20Queries/basic_queries.sql) | [Basic results](Results/Basic%20Queries.md) |
+| **Advanced** | Averages by gender and alignment · race mix by publisher · publishers with mixed alignments · weight by race · eye-color groups · window-function comparisons | [advanced_queries.sql](SQL%20Queries/advanced_queries.sql) | [Advanced results](Results/Advanced%20Queries.md) |
 
 ---
 
@@ -142,3 +160,7 @@ The most useful lesson from this dataset was handling messy data before trusting
 **Lashawn Fofung** · Technical Product Manager · [LinkedIn](https://www.linkedin.com/in/lashawnfofung/) · [Data Portfolio](https://github.com/LashawnFofung/Data-Analysis-Portfolio) · [All Projects](https://github.com/LashawnFofung/LashawnFofung-Portfolio)
 
 </div>
+
+---
+
+<p align="center"><sub>Built by Lashawn Fofung · LF™ · Learn. Apply. Grow. Repeat.</sub></p>
